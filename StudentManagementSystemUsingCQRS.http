@@ -1,0 +1,6 @@
+@StudentManagementSystemUsingCQRS_HostAddress = http://localhost:5220
+
+GET {{StudentManagementSystemUsingCQRS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
